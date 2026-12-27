@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahbaz Ali Memon | Portfolio</title>
+<style>
+:root{--bg:#07111f;--panel:#101e31;--blue:#38bdf8;--purple:#818cf8;--text:#f1f5f9;--muted:#a7b5c8;--border:#263850}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{position:sticky;top:0;z-index:5;background:#07111ff5;border-bottom:1px solid var(--border)}
+nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold}.logo span{color:var(--blue)}
+nav div{display:flex;gap:15px;flex-wrap:wrap}
+a{color:inherit;text-decoration:none}nav a:hover{color:var(--blue)}
+main{max-width:1100px;margin:auto;padding:25px 22px 60px}
+section{padding:55px 0}
+h1{font-size:clamp(36px,6vw,65px);line-height:1.15;margin:15px 0}
+h2{font-size:32px;margin-bottom:15px}
+h3{margin-bottom:8px}.blue{color:var(--blue)}
+p{color:var(--muted);margin:8px 0}
+.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:bold}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center;min-height:480px}
+.card{padding:23px;background:var(--panel);border:1px solid var(--border);border-radius:17px}
+.profile{text-align:center;padding:28px}
+.avatar{width:190px;height:190px;object-fit:cover;border-radius:50%;border:3px solid var(--blue);margin:0 auto 18px;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:24px}
+.btn,button{display:inline-block;padding:11px 17px;border:0;border-radius:9px;font-weight:bold;cursor:pointer;margin:5px 5px 5px 0}
+.primary{background:var(--blue);color:#07111f}.secondary{background:transparent;color:var(--text);border:1px solid var(--border)}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}
+.tag{background:#102b40;border:1px solid #27516b;border-radius:8px;padding:5px 11px;color:#8edcff;font-size:14px}
+.auth{max-width:480px;margin:22px auto}
+input,textarea{width:100%;padding:12px;margin:5px 0 14px;background:#091524;color:white;border:1px solid var(--border);border-radius:8px}
+label{font-size:14px}.full{width:100%}
+.hidden{display:none!important}
+.chat{height:250px;overflow:auto;background:#091524;border:1px solid var(--border);border-radius:10px;padding:12px;margin:15px 0}
+.msg{background:#152a41;border-radius:8px;padding:9px;margin:8px 0;overflow-wrap:anywhere}
+footer{text-align:center;padding:25px;border-top:1px solid var(--border)}
+@media(max-width:750px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}nav{justify-content:center}nav div{justify-content:center}.profile{max-width:420px}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<a class="logo" href="#home">Shahbaz<span>.dev</span></a>
+<div>
+<a href=" #Home">Home</a>
+
+
+<a href=" #dashboard">Community</a> <a href=" #auth"> Register </a>
+
+
+<a href=" #about">About</a>
+
+<a href=" #education">Education</a>
+
+<a href= "#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href=" #contact">Contact</a>
+
+</div>
+</nav>
+</header>
+
+<main>
+<!-- PAGE 1: HOME AND REGISTRATION -->
+<section class="hero" id="home">
+<div>
+<div class="eyebrow">Welcome to my website</div>
+<h1>Hi, I'm <span class="blue">Shahbaz Ali Memon</span></h1>
+
+<h3>Programming Learner | Future Web Developer</h3>
+<p>I love programming, learning new technology, logical thinking and creating websites. Welcome to my personal portfolio and developer community.</p>
+<a class="btn primary" href="#about">Explore My Portfolio</a>
+<a class="btn secondary" href="#auth">Join Community</a>
+
+</div>
+</div>
+<div class="card profile">
+<img class="avatar" src="c:\Users\HAMEER SOOMRO\Documents\Shahbaz Ali Memon.jpg" alt="Shahbaz Ali Memon">
+<h2>Shahbaz Ali Memon</h2>
+<p>Learning today. Building tomorrow.</p>
+<div class="tags" style="justify-content:center">
+<span class="tag">C Programming</span><span class="tag">HTML</span><span class="tag">MS Office</span>
+</div>
+</div>
+</section>
+
+<section id="auth">
+<div class="eyebrow">Join our community</div>
+<h2>Sign Up / Login</h2>
+<p>Create a temporary demo account to try the dashboard.</p>
+<div class="card auth">
+<div>
+<button class="primary" id="showSignup">Sign Up</button>
+<button class="secondary" id="showLogin">Login</button>
+</div>
+<form id="signup">
+<label>Full Name</label>
+<input id="newName" required maxlength="60" placeholder="Enter your name">
+<label>Email</label>
+<input id="newEmail" type="email" required placeholder="Enter email">
+<label>Contact</label>
+<input id="contact" type="Contact:" placeholder="Enter your phone number">
+<label>Password</label>
+<input id="newPassword" type="password" required minlength="6" placeholder="At least 6 characters">
+<button class="primary full">Create Account</button>
+</form>
+<form id="login" class="hidden">
+<label>Email</label>
+<input id="loginEmail" type="email" required>
+<label>Password</label>
+<input id="loginPassword" type="password" required>
+<button class="primary full">Login</button>
+</form>
+<p id="authMessage" role="status">Demo only: do not use a real password.</p>
+</div>
+</section>
+
+<!-- PAGE 2: USER COMMUNITY -->
+<section id="dashboard">
+<div class="eyebrow">Community dashboard</div>
+<h2 id="welcome">Share, Learn & Connect</h2>
+<p>Sign up above to try sharing a skill and sending demo chat messages.</p>
+<div id="memberArea" class="hidden">
+<div class="card">
+<h3>Share Your Skills</h3>
+<form id="skillForm">
+<input id="skillText" maxlength="150" required placeholder="What skill can you share?">
+<button class="primary">Share Skill</button>
+</form>
+<div id="skillFeed"></div>
+</div>
+<div class="card" style="margin-top:20px">
+<h3>Public Chat Demo</h3>
+<p>Messages appear only in this browser session. This is not yet a live internet chat.</p>
+<div id="chatMessages" class="chat" aria-live="polite"></div>
+<form id="chatForm">
+<input id="chatText" maxlength="500" required placeholder="Write your message...">
+<button class="primary">Send Message</button>
+</form>
+</div>
+<button class="secondary" id="logout">Log Out</button>
+</div>
+</section>
+
+<!-- PAGE 3: PERSONAL PORTFOLIO -->
+<section id="about">
+<div class="eyebrow">Who I am</div>
+<h2>About Me</h2>
+<div class="card">
+<p>My name is Shahbaz Ali Memon. I have basic knowledge of C programming and HTML. I enjoy learning programming, exploring new technologies, understanding logic and discovering techniques to solve problems. My goal is to improve my skills and build useful websites.</p>
+</div>
+</section>
+
+<section id="education">
+<div class="eyebrow">My learning journey</div>
+<h2>Education & Learning</h2>
+<div class="grid">
+<div class="card"><h3>Programming</h3><p>Basic knowledge of C programming and programming logic.</p></div>
+<div class="card"><h3>Web Development</h3><p>Learning HTML and website structure.</p></div>
+<div class="card"><h3>Computer Skills</h3><p>Knowledge of Microsoft Word, Excel and PowerPoint.</p></div>
+</div>
+<p>Add your actual school, college, qualification and dates here when ready.</p>
+</section>
+
+<section id="skills">
+<div class="eyebrow">What I can do</div>
+<h2>My Skills</h2>
+<div class="grid">
+<div class="card"><h3>C Programming</h3><p>Beginner-level programming fundamentals and logical thinking.</p></div>
+<div class="card"><h3>HTML</h3><p>Creating page layouts, links, forms and website sections.</p></div>
+<div class="card"><h3>MS Office</h3><p>Word documents, Excel spreadsheets and PowerPoint presentations.</p></div>
+</div>
+<div class="tags">
+<span class="tag">Problem Solving</span><span class="tag">Learning Technology</span><span class="tag">Website Creation</span><span class="tag">Logical Thinking</span>
+</div>
+</section>
+
+<section id="projects">
+<div class="eyebrow">My work and goals</div>
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Personal Portfolio</h3><p>A website to introduce myself and showcase my skills.</p><span class="blue">HTML · CSS · JavaScript</span></div>
+<div class="card"><h3>C Practice Programs</h3><p>Beginner programs to improve my coding and logic.</p><span class="blue">C Programming</span></div>
+<div class="card"><h3>Future Projects</h3><p>Learning new technologies to build useful digital products.</p><span class="blue">Learning · Building</span></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="eyebrow">Let's work together</div>
+<h2>Contact Me</h2>
+<div class="card">
+<p>Want a professional website like this for your own portfolio or business? Contact me to discuss your idea.</p>
+<h3 class="blue" style="margin-top:15px">03140386748</h3>
+<a class="btn primary" href="https://wa.me/923140386748" target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a>
+<a class="btn secondary" href="#home">Back to Home</a>
+</div>
+</section>
+</main>
+<footer><p>© <span id="year"></span> Shahbaz Ali Memon | Built with passion.</p></footer>
+
+<script>
+const $ = id => document.getElementById(id);
+$("year").textContent = new Date().getFullYear();
+
+let users = new Map();
+let currentUser = null;
+
+function setMode(mode) {
+  $("signup").classList.toggle("hidden", mode !== "signup");
+  $("login").classList.toggle("hidden", mode !== "login");
+}
+$("showSignup").onclick = () => setMode("signup");
+$("showLogin").onclick = () => setMode("login");
+
+function openDashboard() {
+  $("memberArea").classList.remove("hidden");
+  $("welcome").textContent = "Welcome, " + currentUser.name + "!";
+  $("authMessage").textContent = "Demo login successful.";
+  $("dashboard").scrollIntoView({behavior:"smooth"});
+}
+
+$("signup").addEventListener("submit", event => {
+  event.preventDefault();
+  const name = $("newName").value.trim();
+  const email = $("newEmail").value.trim().toLowerCase();
+  const password = $("newPassword").value;
+  if (users.has(email)) {
+    $("authMessage").textContent = "Email already registered in this demo. Please login.";
+    return;
+  }
+  // Demo only: never store real passwords this way.
+  users.set(email, {name, password});
+  currentUser = {name, email};
+  $("signup").reset();
+  openDashboard();
+});
+
+$("login").addEventListener("submit", event => {
+  event.preventDefault();
+  const email = $("loginEmail").value.trim().toLowerCase();
+  const user = users.get(email);
+  if (!user || user.password !== $("loginPassword").value) {
+    $("authMessage").textContent = "Account not found or password incorrect. Sign up first.";
+    return;
+  }
+  currentUser = {name:user.name, email};
+  $("login").reset();
+  openDashboard();
+});
+
+$("logout").onclick = () => {
+  currentUser = null;
+  $("memberArea").classList.add("hidden");
+  $("welcome").textContent = "Share, Learn & Connect";
+  $("authMessage").textContent = "You have logged out of the demo.";
+  $("auth").scrollIntoView({behavior:"smooth"});
+};
+
+$("skillForm").addEventListener("submit", event => {
+  event.preventDefault();
+  if (!currentUser) return;
+  const skill = $("skillText").value.trim();
+  if (!skill) return;
+  const item = document.createElement("div");
+  item.className = "msg";
+  item.textContent = currentUser.name + " shares: " + skill;
+  $("skillFeed").prepend(item);
+  $("skillText").value = "";
+});
+
+$("chatForm").addEventListener("submit", event => {
+  event.preventDefault();
+  if (!currentUser) return;
+  const message = $("chatText").value.trim();
+  if (!message) return;
+  const item = document.createElement("div");
+  item.className = "msg";
+  item.textContent = currentUser.name + ": " + message;
+  $("chatMessages").appendChild(item);
+  $("chatMessages").scrollTop = $("chatMessages").scrollHeight;
+  $("chatText").value = "";
+});
+</script>
+</body>
+</html>
